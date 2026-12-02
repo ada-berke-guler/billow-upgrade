@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256"><title>Billow</title><g transform="translate(-5.51 -7.03) scale(1.039)">
+  <title id="title">Billow</title>
+  <path id="b" fill="#1c1a17" d="M47 40 A15 15 0 0 1 77 40 V216 A15 15 0 0 1 47 216 Z M124 77 A77 77 0 1 1 123.99 77 Z M124 107 A47 47 0 1 0 124.01 107 Z"/>
+  <circle id="dot" cx="188" cy="46" r="22" fill="#e06b4f"/>
+</g></svg>

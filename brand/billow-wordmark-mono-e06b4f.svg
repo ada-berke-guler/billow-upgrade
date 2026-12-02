@@ -1,0 +1,5 @@
+<svg fill="#e06b4f" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 724 256" width="724" height="256" role="img" aria-labelledby="title"><title>Billow</title>
+  <title id="title">Billow</title>
+  <path id="wordmark" fill="#e06b4f" d="M32 56 A12 12 0 0 1 56 56 V216 A12 12 0 0 1 32 216 Z M98 108 A60 60 0 1 1 97.99 108 Z M98 132 A36 36 0 1 0 98.01 132 Z M180 120 A12 12 0 0 1 204 120 V216 A12 12 0 0 1 180 216 Z M234 56 A12 12 0 0 1 258 56 V216 A12 12 0 0 1 234 216 Z M288 56 A12 12 0 0 1 312 56 V216 A12 12 0 0 1 288 216 Z M396 108 A60 60 0 1 1 395.99 108 Z M396 132 A36 36 0 1 0 396.01 132 Z M476 120 A12 12 0 0 1 500 120 V168 A36 36 0 0 0 572 168 V132 A12 12 0 0 1 596 132 V168 A36 36 0 0 0 668 168 V120 A12 12 0 0 1 692 120 V168 A60 60 0 0 1 584 204 A60 60 0 0 1 476 168 Z"/>
+  <circle id="dot" cx="192" cy="72" r="18" fill="#e06b4f"/>
+</svg>

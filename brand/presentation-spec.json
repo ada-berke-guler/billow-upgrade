@@ -1,0 +1,32 @@
+{
+  "brand": "Billow",
+  "tagline": "Abonelik ve harcama takibi",
+  "brief": "Aboneliklerini takvimde gören, harcamalarını kaydeden, hesap gerektirmeyen ve verisini tarayıcıda tutan bir uygulama. Sakin, sıcak ve dürüst hissettirmeli; para uygulamalarının telaşlı, klişe görünüşünden uzak durmalı.",
+  "adjectives": ["sakin", "sıcak", "düzenli", "dürüst"],
+  "criteria": "Başarı: finans klişelerinden ($, ok, kalkan, mavi) uzak, 16 px'te tanınır, tek renkte çalışır, uygulamanın ödeme noktasıyla bağ kurar.",
+  "industry": "consumer-app",
+  "nav": ["Takvim", "Yıllık özet", "Yedek"],
+  "brand_color": "#e06b4f",
+  "tile_color": "#1c1a17",
+  "greyscale": false,
+  "final": true,
+  "designer": "Billow",
+  "concepts": [
+    {
+      "name": "Dalga w",
+      "symbol": "billow-symbol.svg",
+      "lockup": "billow-wordmark.svg",
+      "symbol_on_tile": "billow-symbol-on-dark.svg",
+      "symbol_on_dark": "billow-symbol-on-dark.svg",
+      "lockup_on_dark": "billow-wordmark-on-dark.svg",
+      "idea": "Elle çizilmiş billow: w iki dalga çukuru, i'nin noktası takvimdeki mercan ödeme noktası.",
+      "rationale": [
+        "Tek çizgi kalınlığı ve yuvarlak uçlar sakin, düzenli bir ses veriyor",
+        "Mercan nokta uygulamanın kendi görsel dilinden geliyor",
+        "Küçük boyutta b + nokta; bildirim noktasını da çağrıştırıyor",
+        "Yazı tipine bağlı değil; tüm harfler çizilmiş şekiller"
+      ]
+    }
+  ],
+  "recommendation": "Dalga w — uygulamanın içindeki ödeme noktasını markaya taşıyor ve 16 px'ten tabelaya kadar aynı fikirle çalışıyor."
+}
